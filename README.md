@@ -2,7 +2,7 @@
 
 **Dependency-only RPM metapackages for composing LinSpectacles installation sets.**
 
-Current repository release: **0.0.5**
+Current repository release: **0.0.7**
 
 Repository: <https://github.com/linspectacles/linspectacles-metapackages>
 
@@ -18,7 +18,7 @@ The metapackages here only express installation relationships between those inde
 
 | Metapackage | Composition | Status |
 | --- | --- | --- |
-| **`linspectacles`** | requires `linspectacles-hub`; recommends `linspectacles-modules` | **Available — 0.0.3** |
+| **`linspectacles`** | recommends `linspectacles-hub` + `linspectacles-modules` | **Available — 0.0.4** |
 | **`linspectacles-applets`** | recommends all 44 official LinSpectacles applet RPMs | **Available — 0.0.1** |
 | **`linspectacles-full`** | requires `linspectacles` + `linspectacles-applets` | **Available — 0.0.1** |
 
@@ -27,7 +27,7 @@ The intended package relationship is:
 ```text
 linspectacles-full
 ├── linspectacles
-│   ├── linspectacles-hub
+│   ├── linspectacles-hub (recommended)
 │   └── linspectacles-modules (recommended)
 └── linspectacles-applets
     └── all 44 official LinSpectacles applet RPMs (recommended)
@@ -50,7 +50,6 @@ linspectacles-metapackages/
 │           └── linspectacles.spec
 ├── linspectacles-applets/
 │   ├── README.md
-│   ├── factory/
 │   │   └── ...
 │   └── packaging/
 │       └── rpm/
@@ -73,14 +72,14 @@ This layout is intentional: each metapackage occupies a sibling directory, while
 
 ## Implemented metapackage: linspectacles
 
-The currently implemented metapackage requires the Hub and recommends the optional Hub Modules metapackage:
+The currently implemented metapackage recommends the Hub and the optional Hub Modules metapackage:
 
 ```text
-Requires:   linspectacles-hub
+Recommends: linspectacles-hub
 Recommends: linspectacles-modules
 ```
 
-Standard DNF installations include recommended dependencies by default. The package has no runtime payload of its own and deliberately has no exact dependency-version pins.
+Standard DNF installations include recommended dependencies by default, so the normal install still brings in both Hub and Modules while allowing either to be removed independently. The package has no runtime payload of its own and deliberately has no exact dependency-version pins.
 
 See [`linspectacles/README.md`](linspectacles/README.md) for the package contract and build instructions.
 

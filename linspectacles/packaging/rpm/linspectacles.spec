@@ -1,5 +1,5 @@
 Name:           linspectacles
-Version:        0.0.3
+Version:        0.0.4
 Release:        1%{?dist}
 Summary:        LinSpectacles core workbench metapackage
 License:        GPL-3.0-or-later
@@ -9,7 +9,7 @@ Packager:       brunonlinespace
 Source0:        %{name}-%{version}.tar.gz
 BuildArch:      noarch
 
-Requires:       linspectacles-hub
+Recommends:     linspectacles-hub
 Recommends:     linspectacles-modules
 
 %description
@@ -19,8 +19,8 @@ normal installation.
 
 This package contains no application, applet, Hub Module, helper or runtime
 payload. The Hub and Modules remain separately packaged, versioned and
-upgradeable. The Hub is required; the Modules metapackage is recommended and
-may be removed independently.
+upgradeable. The Hub and Modules metapackages are recommended and may each be removed
+independently while the composition metapackage remains installed.
 
 %prep
 %autosetup
@@ -36,6 +36,11 @@ may be removed independently.
 %doc README.md
 
 %changelog
+* Sat Nov 28 2026 brunonlinespace - 0.0.4-1
+- Change linspectacles-hub from Requires to Recommends.
+- Keep linspectacles-modules as Recommends.
+- Preserve default installation of Hub and Modules under standard DNF weak-dependency behavior while allowing either component to be removed independently.
+
 * Tue Nov 17 2026 brunonlinespace - 0.0.3-1
 - Keep linspectacles-hub as a required dependency.
 - Change linspectacles-modules from Requires to Recommends so the Modules metapackage can be removed independently while remaining installed by default under standard DNF weak-dependency behavior.

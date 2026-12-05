@@ -4,7 +4,7 @@
 
 **Convenience RPM metapackage for installing [LinSpectacles Hub](https://github.com/linspectacles/linspectacles-hub) together with the official [LinSpectacles Hub Modules](https://github.com/linspectacles/linspectacles-modules).**
 
-Current metapackage release: **0.0.3**
+Current metapackage release: **0.0.4**
 
 Source repository: <https://github.com/linspectacles/linspectacles-metapackages>
 
@@ -14,10 +14,10 @@ Source repository: <https://github.com/linspectacles/linspectacles-metapackages>
 
 Its dependency contract is:
 
-- `linspectacles-hub` — **required** LinSpectacles host/workbench.
+- `linspectacles-hub` — **recommended** LinSpectacles host/workbench.
 - `linspectacles-modules` — **recommended** metapackage for the official optional Hub Modules.
 
-Standard DNF installations include recommended dependencies by default, so a normal `dnf install linspectacles` still installs the Hub together with the official Hub Module set. The Modules metapackage can subsequently be removed without requiring removal of `linspectacles` or `linspectacles-hub`.
+Standard DNF installations include recommended dependencies by default, so a normal `dnf install linspectacles` still installs the Hub together with the official Hub Module set. The Hub and Modules metapackages can subsequently be removed independently without requiring removal of `linspectacles`.
 
 The package contains **no application runtime, applet implementation, Hub Module implementation, desktop entry, helper binary, or other runtime payload of its own**. Those files remain owned by their individual RPM packages.
 
@@ -27,7 +27,7 @@ There are deliberately no exact dependency-version pins. The Hub and Hub Modules
 
 ```text
 linspectacles
-├── linspectacles-hub
+├── linspectacles-hub (recommended)
 └── linspectacles-modules (recommended)
     ├── linspectacles-module-applet-organizer
     ├── linspectacles-module-boot-environment
@@ -39,7 +39,7 @@ linspectacles
 
 A normal installation therefore installs the Hub plus the complete official Hub Module set available through `linspectacles-modules`.
 
-The individual packages remain independently versioned and separately owned. `linspectacles-hub` remains a required dependency of `linspectacles`; `linspectacles-modules` is recommended and may be removed independently.
+The individual packages remain independently versioned and separately owned. Both `linspectacles-hub` and `linspectacles-modules` are recommended and may be removed independently.
 
 ## Installation
 
@@ -72,7 +72,7 @@ This repository does not configure a COPR or other package repository by itself.
 ```text
 linspectacles-full                         [WIP]
 ├── linspectacles                          [implemented here]
-│   ├── linspectacles-hub
+│   ├── linspectacles-hub (recommended)
 │   └── linspectacles-modules (recommended)
 └── linspectacles-applets                  [WIP]
 ```

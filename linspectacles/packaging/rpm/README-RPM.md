@@ -2,7 +2,7 @@
 
 This directory contains the Fedora/RPM packaging source for the dependency-only **`linspectacles`** metapackage.
 
-Current metapackage release: **0.0.3**
+Current metapackage release: **0.0.4**
 
 Canonical source repository: <https://github.com/linspectacles/linspectacles-metapackages>
 
@@ -11,11 +11,11 @@ Canonical source repository: <https://github.com/linspectacles/linspectacles-met
 The package dependency contract is:
 
 ```spec
-Requires:       linspectacles-hub
+Recommends:     linspectacles-hub
 Recommends:     linspectacles-modules
 ```
 
-There are deliberately no exact dependency-version pins. Standard DNF installations include the recommended Modules metapackage by default, while allowing it to be removed independently from `linspectacles` and the required Hub package.
+There are deliberately no exact dependency-version pins. Standard DNF installations include the recommended Hub and Modules metapackages by default, while allowing either to be removed independently from `linspectacles`.
 
 The package contains no Hub source, Module source, applet source, launcher, desktop entry, helper, or other runtime payload. Those remain owned by their individual packages and repositories.
 
@@ -33,14 +33,14 @@ This creates:
 
 ```text
 linspectacles/packaging/rpm/dist-rpm/
-├── linspectacles-0.0.3.tar.gz
+├── linspectacles-0.0.4.tar.gz
 └── linspectacles.spec
 ```
 
 The source tarball contains only the documentation and license payload needed by this dependency-only RPM:
 
 ```text
-linspectacles-0.0.3/
+linspectacles-0.0.4/
 ├── LICENSE
 └── README.md
 ```
@@ -58,4 +58,4 @@ Binary RPM and SRPM output is copied into `dist-rpm/` together with the prepared
 
 ## Ownership boundary
 
-Installing `linspectacles` composes the core LinSpectacles workbench by requiring `linspectacles-hub` and recommending `linspectacles-modules`. It does not duplicate or take ownership of files from either dependency.
+Installing `linspectacles` composes the core LinSpectacles workbench by recommending `linspectacles-hub` and `linspectacles-modules`. It does not duplicate or take ownership of files from either dependency.
