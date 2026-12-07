@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0a1218">
+  <meta name="description" content="Independent, read-only-first Linux inspectors and an optional Hub. Explore 50 applets, their Linux system layers and installation on Fedora.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LinSpectacles">
+  <meta property="og:title" content="LinSpectacles — Focused Linux Inspection Tools">
+  <meta property="og:description" content="Independent, read-only-first Linux inspectors and an optional Hub. Explore 50 applets, their Linux system layers and installation on Fedora.">
+  <meta property="og:image" content="https://linspectacles.github.io/assets/logo.png">
+  <link rel="canonical" href="https://linspectacles.github.io/">
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <title>LinSpectacles — Focused Linux Inspection Tools</title>
+</head>
+<body class="page-home">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="site-shell">
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="LinSpectacles homepage"><img src="assets/logo.png" alt="" width="56" height="56"><span><strong>Lin<span>Spectacles</span></strong><small>Linux inspection tools</small></span></a>
+    <nav class="primary-nav" aria-label="Main navigation">
+      <a class="is-active" href="index.html" aria-current="page">Home</a>
+      <a class="" href="applets.html" >Applets</a>
+      <a href="index.html#hub">Hub</a>
+      <a href="index.html#principles">Principles</a>
+      <a href="index.html#install">Install</a>
+      <a class="nav-github" href="https://github.com/linspectacles/" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+   <div class="container hero-inner">
+     <div class="hero-copy">
+       <p class="eyebrow"><span class="eyebrow-dot"></span> OPEN SOURCE <span class="eyebrow-separator">/</span> LINUX NATIVE</p>
+       <h1 id="hero-title">Look closer<br>at <em>Linux.</em></h1>
+       <p class="hero-lead">Focused Linux inspection tools for people who want to see what the system is actually reporting.</p>
+       <p class="hero-detail">One subsystem. One focused tool. One honest view of the underlying data.</p>
+       <div class="hero-actions"><a class="button button-primary" href="applets.html">Explore 50 applets <span aria-hidden="true">→</span></a><a class="button button-secondary" href="https://github.com/linspectacles/" target="_blank" rel="noopener noreferrer">Explore on GitHub ↗</a></div>
+       <p class="hero-footnote">Standalone inspectors · Optional Hub · Read-only by default</p>
+     </div>
+     <div class="hero-art" aria-label="Official LinSpectacles logo and project information">
+       <div class="hero-art-top"><span class="status-dot"></span> LINSPECTACLES <span class="hero-art-right">SYS / INSPECT</span></div>
+       <div class="hero-emblem"><span class="emblem-halo"></span><img src="assets/logo.png" alt="LinSpectacles penguin and X-ray logo with green spectacles" width="256" height="256"></div>
+       <div class="hero-art-bottom"><span><b>50</b> APPLETS</span><span><b>13</b> SYSTEM LAYERS</span><span><b>06</b> HUB MODULES</span></div>
+     </div>
+   </div>
+  </section>
+  <section class="overview-section section" id="about" aria-labelledby="about-title">
+   <div class="container overview-grid">
+     <div class="section-intro"><span class="section-index">01 / INTRODUCTION</span><h2 id="about-title">A clearer view of the system beneath.</h2><p>LinSpectacles is an open-source family of graphical Linux inspectors. It gives familiar system interfaces a clear graphical face while preserving their native terminology, provenance and boundaries.</p><p>Instead of hiding Linux behind a generic dashboard, each independently useful applet concentrates on a distinct source or subsystem.</p></div>
+     <div class="overview-aside"><div class="source-label">INSPECTION SOURCES</div><div class="source-list"><span>/proc</span><span>/sys</span><span>systemd</span><span>journal</span><span>kernel interfaces</span><span>package databases</span></div><div class="overview-rule"><span class="rule-symbol">↳</span> Observe rather than administer.<br><span class="rule-symbol">↳</span> Explain where information came from.<br><span class="rule-symbol">↳</span> Inspect on the user's terms.</div></div>
+   </div>
+  </section>
+  <section class="section showcase-section" id="explore" aria-labelledby="showcase-title">
+   <div class="container"><div class="section-heading"><div><span class="section-index">02 / THE APPLETS</span><h2 id="showcase-title">Small in scope.<br>Deep in detail.</h2></div><div class="heading-side"><p>From kernel modules and hardware topology to live CPU, memory, storage and networking information.</p><a href="applets.html" class="text-link">Browse the full catalogue <span aria-hidden="true">→</span></a></div></div>
+     <div class="feature-grid"><article class="feature-card">
+  <a class="feature-image" href="https://raw.githubusercontent.com/linspectacles/linspectacles/main/screenshots/applets/linux-resmon.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size Resource Monitor screenshot">
+        <img src="https://raw.githubusercontent.com/linspectacles/linspectacles/main/screenshots/applets/linux-resmon.png" alt="Screenshot of Resource Monitor" loading="lazy" decoding="async" width="900" height="540">
+        <span class="image-note">Resource Monitor · screenshot <span aria-hidden="true">↗</span></span>
+    </a>
+  <div class="feature-body"><p class="feature-kicker">Userland</p><h3>Resource Monitor</h3><p>Live CPU, memory, disk and network monitoring with Linux-native process, service, handle, memory, storage and socket views plus a parallel TUI.</p><a class="text-link" href="https://github.com/linspectacles/linux-resmon" target="_blank" rel="noopener noreferrer">Repository<span class="out-arrow" aria-hidden="true">↗</span></a></div>
+</article>
+<article class="feature-card">
+  <a class="feature-image" href="https://raw.githubusercontent.com/linspectacles/linspectacles/main/screenshots/applets/kernel-modules.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size Kernel Modules screenshot">
+        <img src="https://raw.githubusercontent.com/linspectacles/linspectacles/main/screenshots/applets/kernel-modules.png" alt="Screenshot of Kernel Modules" loading="lazy" decoding="async" width="900" height="540">
+        <span class="image-note">Kernel Modules · screenshot <span aria-hidden="true">↗</span></span>
+    </a>
+  <div class="feature-body"><p class="feature-kicker">Kernel</p><h3>Kernel Modules</h3><p>Inspects loaded kernel modules using `/proc/modules`, `modinfo` and sysfs, including relationships, parameters, taint context and selected-module symbols.</p><a class="text-link" href="https://github.com/linspectacles/kernel-modules" target="_blank" rel="noopener noreferrer">Repository<span class="out-arrow" aria-hidden="true">↗</span></a></div>
+</article>
+<article class="feature-card">
+  <a class="feature-image" href="https://raw.githubusercontent.com/linspectacles/linspectacles/main/screenshots/applets/problem-finder.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size Problem Finder screenshot">
+        <img src="https://raw.githubusercontent.com/linspectacles/linspectacles/main/screenshots/applets/problem-finder.png" alt="Screenshot of Problem Finder" loading="lazy" decoding="async" width="900" height="540">
+        <span class="image-note">Problem Finder · screenshot <span aria-hidden="true">↗</span></span>
+    </a>
+  <div class="feature-body"><p class="feature-kicker">Multi-Layer</p><h3>Problem Finder</h3><p>Explicitly scans a fixed 90-check catalogue across 15 Linux problem categories, with searchable/filterable findings and optional narrow helper-backed visibility.</p><a class="text-link" href="https://github.com/linspectacles/problem-finder" target="_blank" rel="noopener noreferrer">Repository<span class="out-arrow" aria-hidden="true">↗</span></a></div>
+</article></div>
+     <div class="catalogue-prompt"><span><b>50 specialist tools</b> spanning 13 Linux system layers, with one repository per applet.</span><a class="button button-small" href="applets.html">All applets <span aria-hidden="true">→</span></a></div>
+   </div>
+  </section>
+  <section class="section hub-section" id="hub" aria-labelledby="hub-title">
+   <div class="container"><div class="section-heading"><div><span class="section-index">03 / THE WORKBENCH</span><h2 id="hub-title">Independent tools.<br>One optional Hub.</h2></div><div class="heading-side"><p>Use the applets on their own, or bring them together with shared navigation and optional modules in the LinSpectacles Hub.</p></div></div>
+   <div class="hub-grid"><a class="hub-screenshot" href="https://github.com/linspectacles/linspectacles/blob/main/screenshots/hub/linspectacles-hub.png" target="_blank" rel="noopener noreferrer" aria-label="View full-size LinSpectacles Hub screenshot"><div class="hub-windowbar"><span class="window-dots"><i></i><i></i><i></i></span><span>LinSpectacles Hub</span><span>↗</span></div><img src="https://raw.githubusercontent.com/linspectacles/linspectacles/main/screenshots/hub/linspectacles-hub.png" alt="LinSpectacles Hub desktop application screenshot" loading="lazy" width="900" height="550"><span class="hub-image-caption">Actual Hub screenshot · open full size ↗</span></a>
+   <div class="hub-copy"><p>The Hub is a host and workbench, not a prerequisite for running the inspectors. Its modules enhance navigation, context, reference material and privileged-helper management while keeping the applets independent.</p><p class="mini-label">OFFICIAL HUB MODULES / 06</p><ul class="module-list"><li>Applet Organizer</li><li>Boot Environment</li><li>Encyclopedia &amp; What’s This?</li><li>Privileged Helpers</li><li>System Identity</li><li>System Pulse</li></ul><div class="hub-links"><a class="text-link" href="https://github.com/linspectacles/linspectacles-hub" target="_blank" rel="noopener noreferrer">Hub repository<span class="out-arrow" aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/linspectacles/linspectacles/tree/main/modules" target="_blank" rel="noopener noreferrer">Modules repository<span class="out-arrow" aria-hidden="true">↗</span></a></div></div></div>
+   <p class="architecture-line">Inspectors inspect Linux. <span>Hub modules enhance the workbench.</span></p>
+   </div>
+  </section>
+  <section class="section principles-section" id="principles" aria-labelledby="principles-title">
+    <div class="container"><div class="section-heading"><div><span class="section-index">04 / PHILOSOPHY</span><h2 id="principles-title">Evidence first.<br>Interpretation second.</h2></div><p class="heading-side">LinSpectacles follows a few deliberate rules to keep the data recognisably Linux and the tools honest about their limits.</p></div>
+    <div class="principles-grid">
+      <article class="principle"><span class="principle-number">01</span><h3>Specialist tools first</h3><p>One subsystem, one focused inspector—rather than one application pretending to explain everything.</p></article>
+      <article class="principle"><span class="principle-number">02</span><h3>Linux-native semantics</h3><p>Familiar graphical presentation, without renaming Linux concepts to imitate other systems.</p></article>
+      <article class="principle"><span class="principle-number">03</span><h3>Read-only by default</h3><p>Observe rather than administer. Where needed, privileged access stays explicit, narrow and visibly identified.</p></article>
+      <article class="principle"><span class="principle-number">04</span><h3>Provenance matters</h3><p>Show the actual origin of information: procfs, sysfs, systemd, the journal or another declared source.</p></article>
+      <article class="principle"><span class="principle-number">05</span><h3>No hidden scanning</h3><p>Expensive or privileged inspections happen because the user requests them, not because a dashboard does.</p></article>
+      <article class="principle"><span class="principle-number">06</span><h3>Consistency without sameness</h3><p>Shared inventory, filtering, metadata and export conventions—without sacrificing specialist controls.</p></article>
+    </div>
+  </div></section>
+  <section class="section install-section" id="install" aria-labelledby="install-title">
+    <div class="container"><div class="section-heading"><div><span class="section-index">05 / GET STARTED</span><h2 id="install-title">Install on Fedora.</h2></div><p class="heading-side">LinSpectacles is published through Fedora COPR. You can install the complete suite or choose packages independently.</p></div>
+    <div class="install-layout"><div class="install-steps"><div class="install-step"><div class="step-title"><span>01</span><strong>Enable the COPR repository</strong></div><pre><code>sudo dnf copr enable brunonlinespace/linspectacles</code></pre></div><div class="install-step"><div class="step-title"><span>02</span><strong>Install the complete suite</strong></div><pre><code>sudo dnf install linspectacles-full</code></pre></div></div>
+    <div class="package-panel"><p class="mini-label">CHOOSE WHAT TO INSTALL</p><dl class="packages"><div><dt><code>linspectacles</code></dt><dd>Recommends the Hub and the Hub Modules metapackage.</dd></div><div><dt><code>linspectacles-applets</code></dt><dd>Recommends the complete official applet collection.</dd></div><div><dt><code>linspectacles-modules</code></dt><dd>Recommends all six official Hub Modules.</dd></div><div><dt><code>linspectacles-full</code></dt><dd>The Hub, Modules and applet collection together.</dd></div></dl><a class="text-link" href="https://github.com/linspectacles/linspectacles/tree/main/metapackages" target="_blank" rel="noopener noreferrer">Metapackage sources<span class="out-arrow" aria-hidden="true">↗</span></a><p class="package-footnote">With standard DNF weak-dependency settings, recommended packages are installed by default. Individual packages remain independently installable and removable.</p></div></div>
+  </div></section>
+  <section class="section direction-section" id="direction" aria-labelledby="direction-title">
+    <div class="container direction-layout"><div><span class="section-index">06 / WHERE NEXT</span><h2 id="direction-title">An ecosystem that keeps growing.</h2><p>Current project direction includes richer relationships between inspectors, cross-platform implementations where appropriate, TUI counterparts, broader native packaging and consistent family-wide interactions.</p><p>That future work preserves the same underlying rule: each inspector stays focused and independently useful.</p></div><div class="direction-cta"><span class="mini-label">EXPLORE THE PROJECT</span><p>Browse repositories, source releases and project-specific documentation.</p><a class="button button-secondary" href="https://github.com/linspectacles/" target="_blank" rel="noopener noreferrer">LinSpectacles on GitHub<span class="out-arrow" aria-hidden="true">↗</span></a></div></div>
+  </section>
+</main>
+<footer class="site-footer">
+ <div class="container footer-top">
+   <div class="footer-brand"><img src="assets/logo.png" alt="LinSpectacles logo" loading="lazy" width="62" height="62"><div><strong>LinSpectacles</strong><p>Expose the subsystem. Preserve the evidence. Keep the tool focused.</p></div></div>
+   <nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="applets.html">All applets</a><a href="index.html#install">Installation</a><a href="https://github.com/linspectacles/" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav>
+ </div>
+ <div class="container footer-bottom"><span>Open-source Linux inspection tools · © 2026 <a href="https://brunonlinespace.neocities.org/">brunonlinespace.neocities.org</a></span><span>HTML &amp; CSS · No scripts · <a href="#top">Back to top ↑</a></span></div>
+</footer>
+</div>
+</body>
+</html>
