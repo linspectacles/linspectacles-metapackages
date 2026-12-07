@@ -2,13 +2,13 @@
 
 `linspectacles-applets` is the optional dependency-only RPM metapackage for installing the complete official LinSpectacles applet collection.
 
-Current metapackage release: **0.0.1**
+Current metapackage release: **0.0.2**
 
 Repository: <https://github.com/linspectacles/linspectacles-metapackages>
 
 ## Dependency model
 
-The metapackage contains no applet implementation or runtime executable. It **recommends** all 44 official applet RPMs rather than requiring them.
+The metapackage contains no applet implementation or runtime executable. It **recommends** all 50 official applet RPMs rather than requiring them.
 
 With Fedora/DNF's normal weak-dependency behavior, installing:
 
@@ -33,11 +33,13 @@ Removing the applet collection therefore does not make the Hub or Hub Modules de
 
 ## Recommended applet packages
 
+- `linspectacles-audio-inspector` — Audio Inspector
 - `linspectacles-autostart-inspector` — Autostart Inspector
 - `linspectacles-block-devices` — Block Devices
 - `linspectacles-boot-loaders` — Boot Loaders
 - `linspectacles-boot-timing` — Boot Timing
 - `linspectacles-cgroups-inspector` — Cgroups Inspector
+- `linspectacles-config-inspector` — Config Inspector
 - `linspectacles-coredumps-inspector` — Coredumps Inspector
 - `linspectacles-cpu-vulnerabilities` — CPU Vulnerabilities
 - `linspectacles-crypto-registry` — Crypto Registry
@@ -50,6 +52,7 @@ Removing the applet collection therefore does not make the Hub or Hub Modules de
 - `linspectacles-firmware-inspector` — Firmware Inspector
 - `linspectacles-gpu-inspector` — GPU Inspector
 - `linspectacles-hardware-topology` — Hardware Topology
+- `linspectacles-info-explorer` — Info Explorer
 - `linspectacles-initramfs-inspector` — Initramfs Inspector
 - `linspectacles-input-devices` — Input Devices
 - `linspectacles-installed-software` — Installed Software
@@ -62,8 +65,10 @@ Removing the applet collection therefore does not make the Hub or Hub Modules de
 - `linspectacles-kernel-tunables` — Kernel Tunables
 - `linspectacles-linux-resmon` — Resource Monitor
 - `linspectacles-login-inspector` — Login Inspector
+- `linspectacles-manpage-explorer` — Manpage Explorer
 - `linspectacles-mounted-filesystems` — Mounted Filesystems
 - `linspectacles-namespace-inspector` — Namespace Inspector
+- `linspectacles-network-state` — Network State
 - `linspectacles-path-inspector` — Path Inspector
 - `linspectacles-power-thermal-inspector` — Power and Thermal Inspector
 - `linspectacles-problem-finder` — Problem Finder
@@ -75,6 +80,7 @@ Removing the applet collection therefore does not make the Hub or Hub Modules de
 - `linspectacles-timekeeping-inspector` — Timekeeping Inspector
 - `linspectacles-tpm-inspector` — TPM Inspector
 - `linspectacles-tty-inspector` — TTY Inspector
+- `linspectacles-udev-inspector` — Udev Inspector
 - `linspectacles-virtualisation-inspector` — Virtualisation Inspector
 - `linspectacles-xdg-portals` — XDG Portals
 
